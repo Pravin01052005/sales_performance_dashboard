@@ -1,0 +1,11 @@
+-- 1. Total Sales Revenue
+Total Revenue = SUM(Sales[TotalSales])
+
+-- 2. Total Quantity Sold
+Total Quantity = SUM(Sales[Quantity])
+
+-- 3. Average Order Value (AOV)
+Average Order Value = DIVIDE([Total Revenue], DISTINCTCOUNT(Sales[OrderID]), 0)
+
+-- 4. Gross Profit Margin
+Gross Profit Margin = DIVIDE(SUM(Sales[TotalSales]) - SUM(Sales[TotalCost]), SUM(Sales[TotalSales]), 0)
